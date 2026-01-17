@@ -1,0 +1,76 @@
+{
+  "weapons": [
+    {
+      "weaponId": "rifle_ak",
+      "category": "Primary",
+      "fireRate": 9.5,
+      "fireMode": "Auto",
+      "burstCount": 0,
+      "pelletCount": 0,
+      "magazineSize": 30,
+      "reserveAmmo": 120,
+      "recoilPerShot": 1.4,
+      "recoilRecovery": 3.8
+    },
+    {
+      "weaponId": "rifle_m4",
+      "category": "Primary",
+      "fireRate": 11.2,
+      "fireMode": "Auto",
+      "burstCount": 0,
+      "pelletCount": 0,
+      "magazineSize": 30,
+      "reserveAmmo": 150,
+      "recoilPerShot": 0.9,
+      "recoilRecovery": 4.6
+    },
+    {
+      "weaponId": "rifle_burst",
+      "category": "Primary",
+      "fireRate": 7.8,
+      "fireMode": "Burst",
+      "burstCount": 3,
+      "pelletCount": 0,
+      "magazineSize": 24,
+      "reserveAmmo": 96,
+      "recoilPerShot": 1.1,
+      "recoilRecovery": 5.2
+    },
+    {
+      "weaponId": "shotgun_pump",
+      "category": "Primary",
+      "fireRate": 1.1,
+      "fireMode": "Spread",
+      "burstCount": 0,
+      "pelletCount": 6,
+      "magazineSize": 12,
+      "reserveAmmo": 30,
+      "recoilPerShot": 3.8,
+      "recoilRecovery": 2.0
+    },
+    {
+      "weaponId": "pistol_glock",
+      "category": "Secondary",
+      "fireRate": 6.0,
+      "fireMode": "Single",
+      "burstCount": 0,
+      "pelletCount": 0,
+      "magazineSize": 15,
+      "reserveAmmo": 60,
+      "recoilPerShot": 0.7,
+      "recoilRecovery": 6.0
+    },
+    {
+      "weaponId": "pistol_revolver",
+      "category": "Secondary",
+      "fireRate": 2.8,
+      "fireMode": "Single",
+      "burstCount": 0,
+      "pelletCount": 0,
+      "magazineSize": 6,
+      "reserveAmmo": 36,
+      "recoilPerShot": 1.9,
+      "recoilRecovery": 3.5
+    }
+  ]
+}
